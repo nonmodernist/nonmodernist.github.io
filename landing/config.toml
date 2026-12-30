@@ -1,0 +1,10 @@
+# Temporary landing page. This is a tiny standalone zola site: while
+# .github/workflows/main.yml has BUILD_DIR set to "landing", this is what gets
+# published and the full site (one folder up) stays in the repo, unpublished.
+# To bring the full site back, delete the BUILD_DIR line in that file.
+base_url = "https://nonmodernist.com"
+title = "alexandra edwards, phd"
+description = "This site is being redesigned. Check back soon."
+compile_sass = false
+build_search_index = false
+generate_feeds = false
