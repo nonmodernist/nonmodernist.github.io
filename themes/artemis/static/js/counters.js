@@ -19,7 +19,7 @@ function setDefaultCounters() {
     const movieCounter = document.getElementById('movies-counter');
     const launchCounter = document.getElementById('launch-counter');
     
-    if (bookCounter) bookCounter.textContent = '973';
+    if (bookCounter) bookCounter.textContent = '1015';
     if (movieCounter) movieCounter.textContent = '2736';
     
     // Calculate days since launch (this should always work)

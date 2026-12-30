@@ -13,7 +13,7 @@ tags = [ "meta", "development", "zola" ]
 [extra]
 moon_phase = "quarter"
 tldr = "A development journal tracking decisions, problems solved, and future plans for my digital moon garden."
-decision_count = 6
+decision_count = 7
 solution_count = 2
 future_count = 6
 breaking_count = 2
@@ -153,6 +153,12 @@ Implemented "related notes" and "backlinks" sections on the note pages to show l
 
 **Note:** If a note has backlinks, it will not show the related notes section to avoid redundancy.
 
+
+### Retired status updates {.design-decision}
+
+**Date:** 2026-12-30
+
+Removed status updates from the homepage's recent activity section and from the sitemap. The last one was posted in May 2025. The old updates are still available at [/is](@/is/_index.md).
 
 ## Problems Solved
 
