@@ -15,15 +15,25 @@ path = "research"
 
 - “Hollywood Regionalism: What the Studio System Did with Gene Stratton-Porter’s Nature Novels.” Feminist Media Histories 6.2, Special Issue on Media and the Environment (April 2020): 16-42.
 
-- “‘Entre Nous’: Marjorie Kinnan Rawlings’s Pre-World War II Fan Mail.” The Journal of Florida Literature 25 (2017).
+- “‘Entre Nous’: Marjorie Kinnan Rawlings’s World War II Fan Mail.” The Journal of Florida Literature 25 (2017).
+
+# <span class="og">📖</span> Book chapters
+
+- “Literature Fandom and Literary Fans.” *A Companion to Media Fandom and Fan Studies*, ed. Paul Booth. Wiley Blackwell, 2018. 47-64.
+
+- “In the Regency Alternate Universe: Jane Austen and Fanfiction Culture.” *Fan Phenomena: Jane Austen*, ed. Gabrielle Malcolm. Intellect Books, 2015. 10-18.
 
 # <span class="og">👓</span> Special issue editing
 
-- Co-editor of The Space Between vol. 22, special issue on “Contingency, Precarity, and Jeopardy: Labor in the Space Between.” With A. Layne Craig. Forthcoming, 2026.
+- Co-editor of *The Space Between* vol. 22, special issue on “[Contingency, Precarity, and Jeopardy: Labor in the Space Between](https://scalar.usc.edu/works/the-space-between-literature-and-culture-1914-1945/vol22_2026_special_issue_labor).” With A. Layne Craig. 2026.
 
 # <span class="og">📲</span> Selected digital projects
 
-- [Hotel Florida](http://hotel-florida.ghost.io), occasional dispatches on the three-way fight
+- [Her Hollywood Story](http://www.herhollywoodstory.com), a digital research archive, 2022-present
+
+- [Her Hollywood Story: Film Dataset for Computational Film Analysis](https://doi.org/10.5281/zenodo.20387663), version 1. Zenodo, 2026. <span style="color: #737373">1,136 films (1910-1963) adapted from works by American women writers.</span>
+
+- [Hotel Florida](https://www.hotelflorida.org), occasional dispatches on the three-way fight
 
 - "[A Walk Through Weelaunee Forest](https://www.thexylom.com/post/perspective-a-walk-through-weelaunee-forest)," *The Xylom*. <span style="color: #737373">Finalist for the Atlanta Press Club Award for Best Photo Essay, 2024.</span>
 
