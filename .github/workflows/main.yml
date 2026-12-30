@@ -11,6 +11,9 @@ jobs:
       - name: build_and_deploy
         uses: shalzz/zola-deploy-action@v0.21.0
         env:
+          # Publish only the temporary landing page in /landing.
+          # Delete this line to publish the full site again.
+          BUILD_DIR: landing
           # Target branch
           PAGES_BRANCH: main
           # Provide personal access token
