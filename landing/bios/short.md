@@ -1,0 +1,1 @@
+Alexandra Edwards researches literature, film and media in the early 20th century, with a special interest in neglected women writers and filmmakers. She is the author of *Before Fanfiction: Recovering the Literary History of American Media Fandom* (LSU Press, 2023) and the creator of Her Hollywood Story, a digital archive of films adapted from the work of American women writers.
